@@ -1,8 +1,11 @@
 {
-  "name": "Algo Dashboard",
-  "short_name": "AlgoDash",
-  "start_url": "index.html",
+  "background_color": "#311c1c",
+  "dir": "ltr",
   "display": "standalone",
-  "background_color": "#080b10",
-  "theme_color": "#00e5a0"
+  "name": "harshalbari2007.github",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "harshalbari2007.github",
+  "start_url": "/",
+  "theme_color": "#792a2a"
 }
